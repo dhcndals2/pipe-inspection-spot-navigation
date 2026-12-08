@@ -4,7 +4,21 @@
 
 A quadruped patrols a pipe factory; when it finds a broken pipe, a robot arm picks the matching replacement pipe using a camera and OpenCV and reports whether the grasp succeeded.
 
-> 영상과 로봇팔 파지 코드 추가 예정
+## 🎬 영상
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://youtu.be/NwCqFhz5wDg"><img src="https://img.youtube.com/vi/NwCqFhz5wDg/hqdefault.jpg" width="100%" alt="단안 카메라 비전 기반 로봇팔 파지"></a><br>단안 카메라 비전 기반 로봇팔 파지</td>
+<td align="center" width="50%"><a href="https://youtu.be/TTipvfklD_Y"><img src="https://img.youtube.com/vi/TTipvfklD_Y/hqdefault.jpg" width="100%" alt="Spot 강화학습 보행 + 험지 맵 point-to-point 주행"></a><br>Spot 강화학습 보행 + 험지 맵 point-to-point 주행</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://youtu.be/6cRIZc5KyyI"><img src="https://img.youtube.com/vi/6cRIZc5KyyI/hqdefault.jpg" width="100%" alt="Spot 강화학습 시뮬레이션: 계단 10 cm"></a><br>Spot 강화학습 시뮬레이션: 계단 10 cm</td>
+</tr>
+</table>
+
+<sub>썸네일을 누르면 YouTube에서 재생됩니다.</sub>
+
+> 로봇팔 파지 코드 추가 예정
 
 ## 시스템 흐름
 
