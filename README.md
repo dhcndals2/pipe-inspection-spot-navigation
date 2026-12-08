@@ -4,6 +4,12 @@
 
 A quadruped patrols a pipe factory; when it finds a broken pipe, a robot arm picks the matching replacement pipe using a camera and OpenCV and reports whether the grasp succeeded.
 
+<p align="center">
+  <img src="media/arm_pipe_grasp.gif" width="54%" alt="Vision-based pipe grasping">
+  <img src="media/spot_p2p_nav.gif" width="44%" alt="Spot point-to-point navigation">
+</p>
+<p align="center"><sub>카메라 기반 파이프 인식·파지 (2배속) · Spot point-to-point 주행 (6배속)</sub></p>
+
 ## 🎬 영상
 
 <table>
