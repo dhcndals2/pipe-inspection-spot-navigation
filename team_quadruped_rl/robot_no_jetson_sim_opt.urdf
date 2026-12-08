@@ -1,0 +1,1142 @@
+<?xml version="1.0" ?>
+<!-- Sim-Only RL optimized URDF (No Jetson Battery) -->
+<robot name="gae">
+  <material name="imu_material">
+    <color rgba="0.615686 0.811765 0.929412 1"/>
+  </material>
+  <material name="rs_body_material">
+    <color rgba="0.792157 0.819608 0.933333 1"/>
+  </material>
+  <material name="rs_glass_material">
+    <color rgba="0.301961 0.301961 0.301961 0.898039"/>
+  </material>
+  <material name="footfr_4_material">
+    <color rgba="0.0980392 0.0980392 0.0980392 1"/>
+  </material>
+  <material name="lr_calf_4_material">
+    <color rgba="0.231373 0.380392 0.705882 1"/>
+  </material>
+  <material name="l_thigh_2_material">
+    <color rgba="0.541176 0.682353 0.839216 1"/>
+  </material>
+  <material name="sts3215_mountb_12_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="sts3215_mountb_11_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="rl_shoulder_4_material">
+    <color rgba="0.980392 0.796078 0.262745 1"/>
+  </material>
+  <material name="sts3215_mountb_10_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="footfr_3_material">
+    <color rgba="0.0980392 0.0980392 0.0980392 1"/>
+  </material>
+  <material name="lr_calf_3_material">
+    <color rgba="0.231373 0.380392 0.705882 1"/>
+  </material>
+  <material name="sts3215_mountb_9_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="sts3215_mountb_8_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="r_thigh_2_material">
+    <color rgba="0.541176 0.682353 0.839216 1"/>
+  </material>
+  <material name="rl_shoulder_3_material">
+    <color rgba="0.980392 0.796078 0.262745 1"/>
+  </material>
+  <material name="sts3215_mountb_7_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="footfr_2_material">
+    <color rgba="0.0980392 0.0980392 0.0980392 1"/>
+  </material>
+  <material name="lr_calf_2_material">
+    <color rgba="0.231373 0.380392 0.705882 1"/>
+  </material>
+  <material name="l_thigh_material">
+    <color rgba="0.541176 0.682353 0.839216 1"/>
+  </material>
+  <material name="sts3215_mountb_6_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="sts3215_mountb_5_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="rl_shoulder_2_material">
+    <color rgba="0.980392 0.796078 0.262745 1"/>
+  </material>
+  <material name="sts3215_mountb_4_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="footfr_material">
+    <color rgba="0.0980392 0.0980392 0.0980392 1"/>
+  </material>
+  <material name="lr_calf_material">
+    <color rgba="0.231373 0.380392 0.705882 1"/>
+  </material>
+  <material name="sts3215_mountb_3_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="sts3215_mountb_2_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="r_thigh_material">
+    <color rgba="0.541176 0.682353 0.839216 1"/>
+  </material>
+  <material name="rl_shoulder_material">
+    <color rgba="0.980392 0.796078 0.262745 1"/>
+  </material>
+  <material name="sts3215_mountb_material">
+    <color rgba="0.301961 0.301961 0.301961 1"/>
+  </material>
+  <material name="siderstringer_2_material">
+    <color rgba="0.231373 0.380392 0.705882 1"/>
+  </material>
+  <material name="frontframe_4_material">
+    <color rgba="0.654902 0.584314 0.823529 1"/>
+  </material>
+  <material name="frontframe_3_material">
+    <color rgba="0.654902 0.584314 0.823529 1"/>
+  </material>
+  <material name="siderstringer_material">
+    <color rgba="0.231373 0.380392 0.705882 1"/>
+  </material>
+  <material name="deck_material">
+    <color rgba="0.866667 0.321569 0.156863 1"/>
+  </material>
+  <material name="back_material">
+    <color rgba="0.615686 0.811765 0.929412 1"/>
+  </material>
+  <material name="topstringerhalf_4_material">
+    <color rgba="0.980392 0.713725 0.00392157 1"/>
+  </material>
+  <material name="frontframe_2_material">
+    <color rgba="0.654902 0.584314 0.823529 1"/>
+  </material>
+  <material name="topstringerhalf_3_material">
+    <color rgba="0.980392 0.713725 0.00392157 1"/>
+  </material>
+  <material name="frontframe_material">
+    <color rgba="0.654902 0.584314 0.823529 1"/>
+  </material>
+  <material name="topstringerhalf_2_material">
+    <color rgba="0.980392 0.713725 0.00392157 1"/>
+  </material>
+  <material name="topstringerhalf_material">
+    <color rgba="0.980392 0.713725 0.00392157 1"/>
+  </material>
+  <material name="rs_mount_vert_material">
+    <color rgba="0.647059 0.647059 0.647059 1"/>
+  </material>
+  <material name="head_material">
+    <color rgba="0.615686 0.811765 0.929412 1"/>
+  </material>
+  <material name="rs_mount_body_material">
+    <color rgba="0.615686 0.811765 0.929412 1"/>
+  </material>
+  <material name="topshell_2_material">
+    <color rgba="0.682353 0.333333 0.737255 1"/>
+  </material>
+  <material name="board_material">
+    <color rgba="0.301961 0.290196 0.262745 1"/>
+  </material>
+  <material name="battery_material">
+    <color rgba="0.615686 0.811765 0.929412 1"/>
+  </material>
+  <material name="battery2_material">
+    <color rgba="0.615686 0.811765 0.929412 1"/>
+  </material>
+  <material name="topshell_material">
+    <color rgba="0.682353 0.333333 0.737255 1"/>
+  </material>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.012 0.0003 0.0" rpy="0 0 0"/>
+      <mass value="2.2000"/>
+      <inertia ixx="0.00305000" ixy="0" ixz="0" iyy="0.01615000" iyz="0" izz="0.01655000"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0 -0 -0" rpy="3.14159 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="assets/topshell.stl"/>
+      </geometry>
+      <material name="topshell_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 -0" rpy="3.14159 -0 -3.14159"/>
+      <geometry>
+        <mesh filename="assets/topshell.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0 -0 -0.032" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="assets/battery2.stl"/>
+      </geometry>
+      <material name="battery2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 -0.032" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="assets/battery2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.05245 0 -0" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/battery.stl"/>
+      </geometry>
+      <material name="battery_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.05245 0 -0" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/battery.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.05745 0 0.0065" rpy="3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="assets/board.stl"/>
+      </geometry>
+      <material name="board_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.05745 0 0.0065" rpy="3.14159 0 -0"/>
+      <geometry>
+        <mesh filename="assets/board.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0 -0 0.0218" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="assets/topshell.stl"/>
+      </geometry>
+      <material name="topshell_2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 0.0218" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="assets/topshell.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.208811 0.00200116 0.034335" rpy="-1.39626 -0 1.5708"/>
+      <geometry>
+        <mesh filename="assets/rs_mount_body.stl"/>
+      </geometry>
+      <material name="rs_mount_body_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.208811 0.00200116 0.034335" rpy="-1.39626 -0 1.5708"/>
+      <geometry>
+        <mesh filename="assets/rs_mount_body.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.177587 0.034 0.0538" rpy="-0 0 -3.14159"/>
+      <geometry>
+        <mesh filename="assets/head.stl"/>
+      </geometry>
+      <material name="head_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.177587 0.034 0.0538" rpy="-0 0 -3.14159"/>
+      <geometry>
+        <mesh filename="assets/head.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.206842 -0.0225 0.0346823" rpy="-1.39626 -0 1.5708"/>
+      <geometry>
+        <mesh filename="assets/rs_mount_vert.stl"/>
+      </geometry>
+      <material name="rs_mount_vert_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.206842 -0.0225 0.0346823" rpy="-1.39626 -0 1.5708"/>
+      <geometry>
+        <mesh filename="assets/rs_mount_vert.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.1145 -0 0.0278" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="assets/topstringerhalf.stl"/>
+      </geometry>
+      <material name="topstringerhalf_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.1145 -0 0.0278" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="assets/topstringerhalf.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.1145 -0 -0.006" rpy="-3.14159 0 0"/>
+      <geometry>
+        <mesh filename="assets/topstringerhalf.stl"/>
+      </geometry>
+      <material name="topstringerhalf_2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.1145 -0 -0.006" rpy="-3.14159 0 0"/>
+      <geometry>
+        <mesh filename="assets/topstringerhalf.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.1635 -0 0.00139721" rpy="-1.5708 -0 1.5708"/>
+      <geometry>
+        <mesh filename="assets/frontframe.stl"/>
+      </geometry>
+      <material name="frontframe_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.1635 -0 0.00139721" rpy="-1.5708 -0 1.5708"/>
+      <geometry>
+        <mesh filename="assets/frontframe.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.1585 -0 -0.006" rpy="-3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/topstringerhalf__2.stl"/>
+      </geometry>
+      <material name="topstringerhalf_3_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.1585 -0 -0.006" rpy="-3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/topstringerhalf__2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.1635 -0 0.00139721" rpy="-1.5708 0 -1.5708"/>
+      <geometry>
+        <mesh filename="assets/frontframe__2.stl"/>
+      </geometry>
+      <material name="frontframe_2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.1635 -0 0.00139721" rpy="-1.5708 0 -1.5708"/>
+      <geometry>
+        <mesh filename="assets/frontframe__2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.1145 -0 0.0278" rpy="-0 0 3.14159"/>
+      <geometry>
+        <mesh filename="assets/topstringerhalf__2.stl"/>
+      </geometry>
+      <material name="topstringerhalf_4_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.1145 -0 0.0278" rpy="-0 0 3.14159"/>
+      <geometry>
+        <mesh filename="assets/topstringerhalf__2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.1635 -0 0.0112472" rpy="1.5708 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="assets/back.stl"/>
+      </geometry>
+      <material name="back_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.1635 -0 0.0112472" rpy="1.5708 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="assets/back.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0 0 -0.003" rpy="-0 -0 3.14159"/>
+      <geometry>
+        <mesh filename="assets/deck.stl"/>
+      </geometry>
+      <material name="deck_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.003" rpy="-0 -0 3.14159"/>
+      <geometry>
+        <mesh filename="assets/deck.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0 -0.065 0.0035881" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="assets/siderstringer.stl"/>
+      </geometry>
+      <material name="siderstringer_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0.065 0.0035881" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="assets/siderstringer.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.1095 -0 0.00139721" rpy="-1.5708 -0 1.5708"/>
+      <geometry>
+        <mesh filename="assets/frontframe__3.stl"/>
+      </geometry>
+      <material name="frontframe_3_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.1095 -0 0.00139721" rpy="-1.5708 -0 1.5708"/>
+      <geometry>
+        <mesh filename="assets/frontframe__3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.1095 -0 0.00139721" rpy="-1.5708 0 -1.5708"/>
+      <geometry>
+        <mesh filename="assets/frontframe__3.stl"/>
+      </geometry>
+      <material name="frontframe_4_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.1095 -0 0.00139721" rpy="-1.5708 0 -1.5708"/>
+      <geometry>
+        <mesh filename="assets/frontframe__3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0 0.065 0.0035881" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="assets/siderstringer.stl"/>
+      </geometry>
+      <material name="siderstringer_2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0.065 0.0035881" rpy="1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="assets/siderstringer.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_hip">
+    <inertial>
+      <origin xyz="-0.0141784 -1.8e-10 0.0198925" rpy="0 0 0"/>
+      <mass value="0.0600"/>
+      <inertia ixx="9.78000e-06" ixy="0" ixz="0" iyy="1.91000e-05" iyz="0" izz="1.70000e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0 -0 0.0352" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 0.0352" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.0195481 -0 0.0017" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/rl_shoulder.stl"/>
+      </geometry>
+      <material name="rl_shoulder_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0195481 -0 0.0017" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/rl_shoulder.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_right_thigh">
+    <inertial>
+      <origin xyz="-0.0546507 0.00614789 -0.0192353" rpy="0 0 0"/>
+      <mass value="0.1200"/>
+      <inertia ixx="2.65000e-05" ixy="0" ixz="0" iyy="0.000249000" iyz="0" izz="0.000251000"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0 -0 0.0043" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/r_thigh.stl"/>
+      </geometry>
+      <material name="r_thigh_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 -0 0.0043" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/r_thigh.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.11 0.0175 -0.0352" rpy="-0 0 2.79253"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.11 0.0175 -0.0352" rpy="-0 0 2.79253"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 -0 -0.0352" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_3_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 -0 -0.0352" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_calf">
+    <inertial>
+      <origin xyz="0.0413444 0.00730208 0.0207" rpy="0 0 0"/>
+      <mass value="0.0500"/>
+      <inertia ixx="1.91600e-05" ixy="0" ixz="0" iyy="6.41600e-05" iyz="0" izz="5.43900e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.0409176 0.014 0.0207" rpy="-1.5708 0 0"/>
+      <geometry>
+        <mesh filename="assets/lr_calf.stl"/>
+      </geometry>
+      <material name="lr_calf_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0409176 0.014 0.0207" rpy="-1.5708 0 0"/>
+      <geometry>
+        <mesh filename="assets/lr_calf.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_foot">
+    <inertial>
+      <origin xyz="-0 0 0" rpy="0 0 0"/>
+      <mass value="0.0120"/>
+      <inertia ixx="7.5000e-07" ixy="0" ixz="0" iyy="7.5000e-07" iyz="0" izz="7.5000e-07"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/footfr.stl"/>
+      </geometry>
+      <material name="footfr_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.030 0.020 0.022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="front_right_foot_joint" type="fixed">
+    <origin xyz="0.109352 0.0211776 0.0207" rpy="-1.5708 0 -0"/>
+    <parent link="leg_calf"/>
+    <child link="leg_foot"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="0" upper="0"/>
+  </joint>
+  <joint name="front_right_calf_joint" type="revolute">
+    <origin xyz="-0.11 0.0175 0" rpy="3.14159 0 2.79253"/>
+    <parent link="leg_right_thigh"/>
+    <child link="leg_calf"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-2.0944" upper="2.0944"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <joint name="front_right_thigh_joint" type="revolute">
+    <origin xyz="-0.0433 0 0.0207" rpy="1.5708 -0.349066 1.5708"/>
+    <parent link="leg_hip"/>
+    <child link="leg_right_thigh"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-1.91986" upper="1.22173"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <joint name="front_right_hip_joint" type="revolute">
+    <origin xyz="0.1158 -0.037 0.002" rpy="1.5708 -0 1.5708"/>
+    <parent link="base_link"/>
+    <child link="leg_hip"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-0.785398" upper="0.785398"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <link name="leg_hip_2">
+    <inertial>
+      <origin xyz="-0.0141784 -1.8e-10 0.0198925" rpy="0 0 0"/>
+      <mass value="0.0600"/>
+      <inertia ixx="9.78000e-06" ixy="0" ixz="0" iyy="1.91000e-05" iyz="0" izz="1.70000e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0 0 0.0352" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_4_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 0.0352" rpy="3.14159 0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.0195481 -0 0.0017" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/rl_shoulder.stl"/>
+      </geometry>
+      <material name="rl_shoulder_2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0195481 -0 0.0017" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/rl_shoulder.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_left_thigh">
+    <inertial>
+      <origin xyz="-0.0546507 -0.0061479 -0.0192353" rpy="0 0 0"/>
+      <mass value="0.1200"/>
+      <inertia ixx="3.75778e-05" ixy="-5.00264e-05" ixz="-2.19936e-06" iyy="0.000353152" iyz="-4.47115e-07" izz="0.000355812"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.11 -0.0175 -0.0352" rpy="0 0 -2.79253"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_5_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.11 -0.0175 -0.0352" rpy="0 0 -2.79253"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 -0.0352" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_6_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0352" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0 0 0.0043" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/l_thigh.stl"/>
+      </geometry>
+      <material name="l_thigh_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 0.0043" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/l_thigh.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_calf_2">
+    <inertial>
+      <origin xyz="0.0413444 -0.00730208 0.0207" rpy="0 0 0"/>
+      <mass value="0.0500"/>
+      <inertia ixx="1.91600e-05" ixy="0" ixz="0" iyy="6.41600e-05" iyz="0" izz="5.43900e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.0409176 -0.014 0.0207" rpy="1.5708 0 0"/>
+      <geometry>
+        <mesh filename="assets/lr_calf.stl"/>
+      </geometry>
+      <material name="lr_calf_2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0409176 -0.014 0.0207" rpy="1.5708 0 0"/>
+      <geometry>
+        <mesh filename="assets/lr_calf.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_foot_2">
+    <inertial>
+      <origin xyz="-0 0 0" rpy="0 0 0"/>
+      <mass value="0.0120"/>
+      <inertia ixx="7.5000e-07" ixy="0" ixz="0" iyy="7.5000e-07" iyz="0" izz="7.5000e-07"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/footfr.stl"/>
+      </geometry>
+      <material name="footfr_2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.030 0.020 0.022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="front_left_foot_joint" type="fixed">
+    <origin xyz="0.109352 -0.0211776 0.0207" rpy="1.5708 0 0"/>
+    <parent link="leg_calf_2"/>
+    <child link="leg_foot_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="0" upper="0"/>
+  </joint>
+  <joint name="front_left_calf_joint" type="revolute">
+    <origin xyz="-0.11 -0.0175 -0" rpy="3.14159 -0 -2.79253"/>
+    <parent link="leg_left_thigh"/>
+    <child link="leg_calf_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-2.0944" upper="2.0944"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <joint name="front_left_thigh_joint" type="revolute">
+    <origin xyz="-0.0433 -0 0.0207" rpy="-1.5708 -0.349066 -1.5708"/>
+    <parent link="leg_hip_2"/>
+    <child link="leg_left_thigh"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-1.22173" upper="1.91986"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <joint name="front_left_hip_joint" type="revolute">
+    <origin xyz="0.1158 0.037 0.002" rpy="-1.5708 -0 -1.5708"/>
+    <parent link="base_link"/>
+    <child link="leg_hip_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-0.785398" upper="0.785398"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <link name="leg_hip_3">
+    <inertial>
+      <origin xyz="-0.0141784 -1.8e-10 0.0198925" rpy="0 0 0"/>
+      <mass value="0.0600"/>
+      <inertia ixx="9.78000e-06" ixy="0" ixz="0" iyy="1.91000e-05" iyz="0" izz="1.70000e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0.0352" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_7_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.0352" rpy="3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.0195481 -0 0.0017" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/rl_shoulder.stl"/>
+      </geometry>
+      <material name="rl_shoulder_3_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0195481 -0 0.0017" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/rl_shoulder.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_right_thigh_2">
+    <inertial>
+      <origin xyz="-0.0546507 0.00614789 -0.0192353" rpy="0 0 0"/>
+      <mass value="0.1200"/>
+      <inertia ixx="2.65000e-05" ixy="0" ixz="0" iyy="0.000249000" iyz="0" izz="0.000251000"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 -0 0.0043" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/r_thigh.stl"/>
+      </geometry>
+      <material name="r_thigh_2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 -0 0.0043" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/r_thigh.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.11 0.0175 -0.0352" rpy="-0 -0 2.79253"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_8_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.11 0.0175 -0.0352" rpy="-0 -0 2.79253"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0 0 -0.0352" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_9_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0352" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_calf_3">
+    <inertial>
+      <origin xyz="0.0413444 0.00730208 0.0207" rpy="0 0 0"/>
+      <mass value="0.0500"/>
+      <inertia ixx="1.91600e-05" ixy="0" ixz="0" iyy="6.41600e-05" iyz="0" izz="5.43900e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.0409176 0.014 0.0207" rpy="-1.5708 0 0"/>
+      <geometry>
+        <mesh filename="assets/lr_calf.stl"/>
+      </geometry>
+      <material name="lr_calf_3_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0409176 0.014 0.0207" rpy="-1.5708 0 0"/>
+      <geometry>
+        <mesh filename="assets/lr_calf.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_foot_3">
+    <inertial>
+      <origin xyz="-0 0 0" rpy="0 0 0"/>
+      <mass value="0.0120"/>
+      <inertia ixx="7.5000e-07" ixy="0" ixz="0" iyy="7.5000e-07" iyz="0" izz="7.5000e-07"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="-0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/footfr.stl"/>
+      </geometry>
+      <material name="footfr_3_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="-0 0 0"/>
+      <geometry>
+        <box size="0.030 0.020 0.022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rear_right_foot_joint" type="fixed">
+    <origin xyz="0.109352 0.0211776 0.0207" rpy="-1.5708 0 0"/>
+    <parent link="leg_calf_3"/>
+    <child link="leg_foot_3"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="0" upper="0"/>
+  </joint>
+  <joint name="rear_right_calf_joint" type="revolute">
+    <origin xyz="-0.11 0.0175 0" rpy="-3.14159 0 2.79253"/>
+    <parent link="leg_right_thigh_2"/>
+    <child link="leg_calf_3"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-2.0944" upper="2.0944"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <joint name="rear_right_thigh_joint" type="revolute">
+    <origin xyz="-0.0433 0 0.0207" rpy="-1.5708 0.349066 -1.5708"/>
+    <parent link="leg_hip_3"/>
+    <child link="leg_right_thigh_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-1.91986" upper="1.22173"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <joint name="rear_right_hip_joint" type="revolute">
+    <origin xyz="-0.1158 -0.037 0.002" rpy="-1.5708 0 1.5708"/>
+    <parent link="base_link"/>
+    <child link="leg_hip_3"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-0.785398" upper="0.785398"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <link name="leg_hip_4">
+    <inertial>
+      <origin xyz="-0.0141784 -1.8e-10 0.0198925" rpy="0 0 0"/>
+      <mass value="0.0600"/>
+      <inertia ixx="9.78000e-06" ixy="0" ixz="0" iyy="1.91000e-05" iyz="0" izz="1.70000e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0.0352" rpy="-3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_10_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.0352" rpy="-3.14159 -0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.0195481 -0 0.0017" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/rl_shoulder.stl"/>
+      </geometry>
+      <material name="rl_shoulder_4_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0195481 -0 0.0017" rpy="0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/rl_shoulder.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_left_thigh_2">
+    <inertial>
+      <origin xyz="-0.0546507 -0.0061479 -0.0192353" rpy="0 0 0"/>
+      <mass value="0.1200"/>
+      <inertia ixx="3.75778e-05" ixy="-5.00264e-05" ixz="-2.19936e-06" iyy="0.000353152" iyz="-4.47115e-07" izz="0.000355812"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.11 -0.0175 -0.0352" rpy="-0 -0 -2.79253"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_11_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.11 -0.0175 -0.0352" rpy="-0 -0 -2.79253"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0 0 -0.0352" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+      <material name="sts3215_mountb_12_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 -0.0352" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="assets/sts3215_mountb.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 -0 0.0043" rpy="-0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/l_thigh.stl"/>
+      </geometry>
+      <material name="l_thigh_2_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 -0 0.0043" rpy="-0 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/l_thigh.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_calf_4">
+    <inertial>
+      <origin xyz="0.0413444 -0.00730208 0.0207" rpy="0 0 0"/>
+      <mass value="0.0500"/>
+      <inertia ixx="1.91600e-05" ixy="0" ixz="0" iyy="6.41600e-05" iyz="0" izz="5.43900e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.0409176 -0.014 0.0207" rpy="1.5708 0 0"/>
+      <geometry>
+        <mesh filename="assets/lr_calf.stl"/>
+      </geometry>
+      <material name="lr_calf_4_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0409176 -0.014 0.0207" rpy="1.5708 0 0"/>
+      <geometry>
+        <mesh filename="assets/lr_calf.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_foot_4">
+    <inertial>
+      <origin xyz="-0 0 0" rpy="0 0 0"/>
+      <mass value="0.0120"/>
+      <inertia ixx="7.5000e-07" ixy="0" ixz="0" iyy="7.5000e-07" iyz="0" izz="7.5000e-07"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/footfr.stl"/>
+      </geometry>
+      <material name="footfr_4_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <box size="0.030 0.020 0.022"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rear_left_foot_joint" type="fixed">
+    <origin xyz="0.109352 -0.0211776 0.0207" rpy="1.5708 0 -0"/>
+    <parent link="leg_calf_4"/>
+    <child link="leg_foot_4"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="0" upper="0"/>
+  </joint>
+  <joint name="rear_left_calf_joint" type="revolute">
+    <origin xyz="-0.11 -0.0175 -0" rpy="-3.14159 -0 -2.79253"/>
+    <parent link="leg_left_thigh_2"/>
+    <child link="leg_calf_4"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-2.0944" upper="2.0944"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <joint name="rear_left_thigh_joint" type="revolute">
+    <origin xyz="-0.0433 0 0.0207" rpy="1.5708 0.349066 1.5708"/>
+    <parent link="leg_hip_4"/>
+    <child link="leg_left_thigh_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-1.22173" upper="1.91986"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <joint name="rear_left_hip_joint" type="revolute">
+    <origin xyz="-0.1158 0.037 0.002" rpy="1.5708 -0 -1.5708"/>
+    <parent link="base_link"/>
+    <child link="leg_hip_4"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="-0.785398" upper="0.785398"/>
+    <dynamics damping="0.1" friction="0.1"/>
+  </joint>
+  <link name="d435i">
+    <inertial>
+      <origin xyz="0.00114915 0.00225828 -0.0124387" rpy="0 0 0"/>
+      <mass value="0.0300"/>
+      <inertia ixx="3.50000e-06" ixy="0" ixz="0" iyy="2.20000e-05" iyz="0" izz="2.20000e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="-8.66922e-07 0.01495 -0.0125" rpy="3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/rs_glass.stl"/>
+      </geometry>
+      <material name="rs_glass_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="-8.66922e-07 0.01495 -0.0125" rpy="3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/rs_glass.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0.01495 -0.0125" rpy="3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/rs_body.stl"/>
+      </geometry>
+      <material name="rs_body_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0.01495 -0.0125" rpy="3.14159 -0 -0"/>
+      <geometry>
+        <mesh filename="assets/rs_body.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="realsense_mount_joint" type="fixed">
+    <origin xyz="0.216538 -2e-12 0.0202798" rpy="-2.96706 -0 1.5708"/>
+    <parent link="base_link"/>
+    <child link="d435i"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="0" upper="0"/>
+  </joint>
+  <link name="imu">
+    <inertial>
+      <origin xyz="-0 -0 -0.0025" rpy="0 0 0"/>
+      <mass value="0.0050"/>
+      <inertia ixx="1.7700e-07" ixy="0" ixz="0" iyy="3.8500e-07" iyz="0" izz="5.4200e-07"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 -0 -0.005" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/imu.stl"/>
+      </geometry>
+      <material name="imu_material">
+        </material>
+    </visual>
+    <collision>
+      <origin xyz="0 -0 -0.005" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="assets/imu.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="imu_mount_joint" type="fixed">
+    <origin xyz="0.009975 0 -0.003" rpy="0 -0 -0"/>
+    <parent link="base_link"/>
+    <child link="imu"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="20.0" velocity="25.0" lower="0" upper="0"/>
+  </joint>
+</robot>

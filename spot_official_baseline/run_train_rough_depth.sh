@@ -1,0 +1,61 @@
+#!/bin/bash
+set -euo pipefail
+
+if [ -z "${TERM:-}" ] || [ "${TERM}" = "dumb" ]; then
+  export TERM=xterm
+fi
+
+ROOT="/workspace/isaaclab"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SCRIPT="${SCRIPT_DIR}/scripts/train_spot_rough_depth.py"
+TASK="Isaac-Spot-Rough-Depth-Local-v0"
+
+NUM_ENVS=512
+HEADLESS=0
+MAX_ITERS=""
+RUN_NAME=""
+SEED=""
+EXTRA_ARGS=()
+
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    -n|--num-envs)
+      NUM_ENVS="$2"; shift 2 ;;
+    --max-iters)
+      MAX_ITERS="$2"; shift 2 ;;
+    --run-name)
+      RUN_NAME="$2"; shift 2 ;;
+    --seed)
+      SEED="$2"; shift 2 ;;
+    --headless)
+      HEADLESS=1; shift ;;
+    --no-headless)
+      HEADLESS=0; shift ;;
+    *)
+      EXTRA_ARGS+=("$1"); shift ;;
+  esac
+done
+
+ARGS=(--task "${TASK}" --num_envs "${NUM_ENVS}" --enable_cameras)
+
+if [[ "${HEADLESS}" -eq 1 ]]; then
+  ARGS+=(--headless)
+fi
+if [[ -n "${MAX_ITERS}" ]]; then
+  ARGS+=(--max_iterations "${MAX_ITERS}")
+fi
+if [[ -n "${RUN_NAME}" ]]; then
+  ARGS+=(--run_name "${RUN_NAME}")
+fi
+if [[ -n "${SEED}" ]]; then
+  ARGS+=(--seed "${SEED}")
+fi
+ARGS+=("${EXTRA_ARGS[@]}")
+
+echo ">> Spot rough+depth training"
+echo ">> task: ${TASK}"
+echo ">> num_envs: ${NUM_ENVS}"
+echo ">> resume: manual only (pass --resume --load_run <run> --checkpoint <ckpt>)"
+
+cd "${ROOT}"
+./isaaclab.sh -p "${SCRIPT}" "${ARGS[@]}"

@@ -1,0 +1,22 @@
+world:
+  usd_path: /workspace/isaaclab/my_work/spot_vslam_factory/maps/factory_pipes.usda
+  sim_time: true
+
+robot:
+  base_frame: base_link
+  imu_frame: imu_link
+  camera_frame: front_depth_camera
+
+topics:
+  rgb: /camera/front/rgb/image_raw
+  camera_info: /camera/front/rgb/camera_info
+  depth: /camera/front/depth/image_raw
+  imu: /imu/data
+  odom: /visual_slam/tracking/odometry
+  cmd_vel: /cmd_vel
+
+navigation:
+  goals:
+    - [6.0, 0.0, 0.0]
+    - [12.0, 1.0, 0.0]
+    - [18.0, -1.2, 0.0]

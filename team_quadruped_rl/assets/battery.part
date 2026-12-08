@@ -1,0 +1,13 @@
+{
+    "configuration": "default",
+    "documentId": "cec2c0337fb464b747af8260",
+    "documentMicroversion": "8dbc681252e0cf32c848299d",
+    "elementId": "abc6f746e5d2fe1a65470cb1",
+    "fullConfiguration": "default",
+    "id": "MCmKsO9UZ98oqGoT8",
+    "isStandardContent": false,
+    "name": "battery <1>",
+    "partId": "JHD",
+    "suppressed": false,
+    "type": "Part"
+}
