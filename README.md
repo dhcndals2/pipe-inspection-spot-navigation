@@ -1,6 +1,6 @@
 # Pipe Inspection Robot: Spot Navigation + Vision Grasping
 
-**4족 로봇이 공장을 정찰하다 부서진 파이프를 찾으면, 로봇팔이 맞는 교체 파이프를 카메라로 인식해 집고 결과를 보고하는 시스템** (SSAFY 프로젝트, 2026-03–04)
+**4족 로봇이 공장을 정찰하다 부서진 파이프를 찾으면, 로봇팔이 맞는 교체 파이프를 카메라로 인식해 집고 결과를 보고하는 시스템** (SSAFY 프로젝트, 2026-02–04)
 
 A quadruped patrols a pipe factory; when it finds a broken pipe, a robot arm picks the matching replacement pipe using a camera and OpenCV and reports whether the grasp succeeded.
 
